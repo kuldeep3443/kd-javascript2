@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React Teacher Agent</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f5fb;
+      color: #222;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      padding: 28px 16px 12px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      color: #4b3fd6;
+    }
+    header p {
+      margin: 0;
+      color: #555;
+    }
+    .chat-box {
+      width: 100%;
+      max-width: 800px;
+      height: 70vh;
+      min-height: 450px;
+      margin: 16px;
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+    }
+    .chat-box iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    footer {
+      font-size: 13px;
+      color: #888;
+      padding: 8px 16px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>React Teacher</h1>
+    <p>Ask me anything about React and JavaScript. We start simple and build up step by step.</p>
+  </header>
+
+  <div class="chat-box">
+    <!-- Your agent's chat window.
+         If it doesn't load, copy the src link again from Copilot Studio
+         (Channels > App > Embed code) and paste it between the quotes below. -->
+    <iframe
+      src="https://copilotstudio.microsoft.com/environments/Default-98deb14a-8f2f-48b2-807f-8a97c96a0ca3/bots/test_reactteacheragent1_gJW7JN/webchat?__version__=2&enableFileAttachment=false&cliAgent=true"
+      title="React Teacher Agent chat">
+    </iframe>
+  </div>
+
+  <footer>Powered by Microsoft Copilot Studio</footer>
+
+</body>
+</html>
